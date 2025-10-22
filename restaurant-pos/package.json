@@ -1,0 +1,52 @@
+{
+  "name": "restaurant-pos-system",
+  "version": "1.0.0",
+  "description": "Modern self-ordering restaurant POS system with React and Node.js",
+  "main": "index.js",
+  "scripts": {
+    "install-all": "npm run install-backend && npm run install-frontend",
+    "install-backend": "cd backend && npm install",
+    "install-frontend": "cd frontend && npm install",
+    "dev": "concurrently \"npm run dev-backend\" \"npm run dev-frontend\"",
+    "dev-backend": "cd backend && npm run dev",
+    "dev-frontend": "cd frontend && npm start",
+    "build": "npm run build-frontend",
+    "build-frontend": "cd frontend && npm run build",
+    "start": "cd backend && npm start",
+    "test": "npm run test-backend && npm run test-frontend",
+    "test-backend": "cd backend && npm test",
+    "test-frontend": "cd frontend && npm test",
+    "lint": "npm run lint-backend && npm run lint-frontend",
+    "lint-backend": "cd backend && npx eslint .",
+    "lint-frontend": "cd frontend && npx eslint src/",
+    "clean": "rm -rf backend/node_modules frontend/node_modules backend/dist frontend/build"
+  },
+  "keywords": [
+    "restaurant",
+    "pos",
+    "ordering-system",
+    "react",
+    "nodejs",
+    "mongodb",
+    "socket.io",
+    "self-ordering",
+    "tablet-ordering"
+  ],
+  "author": "Restaurant POS Team",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^7.6.0"
+  },
+  "engines": {
+    "node": ">=16.0.0",
+    "npm": ">=8.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/your-username/restaurant-pos-system.git"
+  },
+  "bugs": {
+    "url": "https://github.com/your-username/restaurant-pos-system/issues"
+  },
+  "homepage": "https://github.com/your-username/restaurant-pos-system#readme"
+}
